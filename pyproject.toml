@@ -17,6 +17,7 @@ dependencies = [
 
 [project.optional-dependencies]
 dev = ["pytest>=7"]
+eval = ["anthropic>=1.0"]  # agent eval only: python -m evals.agent.run
 
 [tool.setuptools.packages.find]
 include = ["stockpilot*"]  # other top-level folders (muse, paper, data) are not code packages
