@@ -1,16 +1,17 @@
 {
-  "status": "NO SIGNAL",
-  "status_detail": "Data is complete and no buy or sell rule fired.",
+  "status": "ORDERS QUEUED",
+  "status_detail": "Simulated orders are queued for the open of 2026-12-02.",
   "data_problems": [],
-  "asof": "2026-11-30",
-  "latest_completed_session": "2026-11-30",
-  "orders_valid_for_open_of": "2026-12-01",
-  "orders_expire_at": "2026-12-01T14:30:00+00:00",
+  "asof": "2026-12-01",
+  "latest_completed_session": "2026-12-01",
+  "orders_valid_for_open_of": "2026-12-02",
+  "orders_expire_at": "2026-12-02T14:30:00+00:00",
   "start": "2026-11-19",
   "strategy": "breakout",
   "universe": "S&P 500 members, top 50 by 60-day dollar volume, refreshed monthly",
   "buyable_this_month": [
     "AAPL",
+    "ADI",
     "AMAT",
     "AMD",
     "AMZN",
@@ -20,7 +21,6 @@
     "BRK-B",
     "CAT",
     "COHR",
-    "COIN",
     "COST",
     "CRM",
     "CRWD",
@@ -64,42 +64,48 @@
   "currency": "CAD",
   "account_opened": true,
   "initial_capital": 2000.0,
-  "equity": 1961.45,
+  "equity": 1965.4,
   "equity_usd": 1376.22,
-  "usdcad": 1.4252500534057617,
-  "return_pct": -0.0193,
+  "usdcad": 1.4281200170516968,
+  "return_pct": -0.0173,
   "benchmark": "all of it in VFV (S&P 500, CAD)",
-  "benchmark_return_pct": 0.0178,
+  "benchmark_return_pct": 0.0255,
   "notes": [],
-  "market_filter_on": false,
-  "next_open_orders": [],
-  "no_signal_reasons": {
-    "buyable": 49,
-    "evaluated": 49,
-    "above_50d_ma": 12,
-    "new_20d_high": 3,
-    "both": [
-      "PANW",
-      "TSLA"
-    ],
-    "closest": [
-      [
-        "AAPL",
-        0.012824882895259515
-      ],
-      [
-        "MA",
-        0.013423283490302085
-      ],
-      [
-        "V",
-        0.018239084138119477
-      ]
-    ]
-  },
-  "candidates_not_evaluated": [
-    "SNDK"
+  "market_filter_on": true,
+  "next_open_orders": [
+    {
+      "side": "BUY",
+      "symbol": "TSLA",
+      "shares": 0.6485,
+      "approx_value": 275.24,
+      "rank": 1,
+      "candidates": 3,
+      "sized_by": "20% position cap",
+      "planned_stop": 384.81
+    },
+    {
+      "side": "BUY",
+      "symbol": "COHR",
+      "shares": 0.5032,
+      "approx_value": 133.79,
+      "rank": 2,
+      "candidates": 3,
+      "sized_by": "risk budget",
+      "planned_stop": 211.16
+    },
+    {
+      "side": "BUY",
+      "symbol": "BE",
+      "shares": 0.6004,
+      "approx_value": 136.41,
+      "rank": 3,
+      "candidates": 3,
+      "sized_by": "risk budget",
+      "planned_stop": 181.37
+    }
   ],
+  "no_signal_reasons": null,
+  "candidates_not_evaluated": [],
   "positions": [],
   "risk": {
     "cash_pct": 1.0,
@@ -126,5 +132,5 @@
     }
   ],
   "fees_paid": 2.0,
-  "report_markdown": "# Paper trading report 2026-11-30\n\n**Status: NO SIGNAL**. Data is complete and no buy or sell rule fired.\n\n- Data: recorded through 2026-11-30; latest completed NYSE session 2026-11-30\n- Account (simulated money): **CAD 1,961.45** (-1.93% on CAD 2,000 since 2026-11-19); all of it in VFV (S&P 500, CAD) over the same period: +1.78%\n- Booked in USD (US 1,376.22) because the strategy trades US stocks; USD/CAD 1.4253. Currency conversion costs are not modeled.\n- Market filter: OFF, SPY below its 200-day MA, no new buys\n- Universe: S&P 500 members, top 50 by 60-day dollar volume, refreshed monthly\n- Buyable this month (50): AAPL AMAT AMD AMZN AVGO BAC BE BRK-B CAT COHR COIN COST CRM CRWD CSCO CVX DELL GEV GOOGL GS HOOD INTC JNJ JPM KLAC LITE LLY LRCX MA META MRNA MRVL MSFT MU NFLX NOW NVDA ORCL PANW PLTR QCOM SNDK STX TSLA TXN UNH V WDC WMT XOM\n\n## Data note for 2026-11-30\n- Not evaluated (no usable price that day, so not buyable): SNDK. The other 49 were checked normally.\n\n## Orders for the open of 2026-12-01 (valid for that open only)\nNone.\n\n## Why no orders\n- The market filter is off, so no new positions are opened.\n- Of 49 buyable stocks with a price (not already held), 12 closed above their 50-day MA and 3 made a new 20-day closing high; 2 did both.\n- Closest to a signal (above the 50-day MA, gain needed for a new 20-day high): AAPL (+1.3%), MA (+1.3%), V (+1.8%)\n\n## Open positions\nNone.\n\n## Risk\n- Cash 100%, invested 0%, largest position none\n- No positions, so nothing is at risk.\n\n## Closed trades\n| Symbol | Entry date | Exit date | P/L | Return | Reason |\n|---|---|---|---|---|---|\n| NVDA | 2026-11-19 | 2026-11-20 | $-11.87 | -7.7% | closed below 50-day MA |\n| VFV.TO | 2026-11-19 | 2026-11-20 | $-7.51 | -1.5% | closed below 50-day MA |\n"
+  "report_markdown": "# Paper trading report 2026-12-01\n\n**Status: ORDERS QUEUED**. Simulated orders are queued for the open of 2026-12-02.\n\n- Data: recorded through 2026-12-01; latest completed NYSE session 2026-12-01\n- Account (simulated money): **CAD 1,965.40** (-1.73% on CAD 2,000 since 2026-11-19); all of it in VFV (S&P 500, CAD) over the same period: +2.55%\n- Booked in USD (US 1,376.22) because the strategy trades US stocks; USD/CAD 1.4281. Currency conversion costs are not modeled.\n- Market filter: ON, SPY above its 200-day MA, new buys allowed\n- Universe: S&P 500 members, top 50 by 60-day dollar volume, refreshed monthly\n- Buyable this month (50): AAPL ADI AMAT AMD AMZN AVGO BAC BE BRK-B CAT COHR COST CRM CRWD CSCO CVX DELL GEV GOOGL GS HOOD INTC JNJ JPM KLAC LITE LLY LRCX MA META MRNA MRVL MSFT MU NFLX NOW NVDA ORCL PANW PLTR QCOM SNDK STX TSLA TXN UNH V WDC WMT XOM\n\n## Orders for the open of 2026-12-02 (valid for that open only)\n- **BUY TSLA** 0.6485 shares, about $275. Why: new 20-day closing high, above its 50-day MA, market filter on; ranked 1 of 3 candidates by 60-day momentum. Size set by the 20% position cap. Planned stop about $384.81 (reset from the actual fill price).\n- **BUY COHR** 0.5032 shares, about $134. Why: new 20-day closing high, above its 50-day MA, market filter on; ranked 2 of 3 candidates by 60-day momentum. Size set by the risk budget. Planned stop about $211.16 (reset from the actual fill price).\n- **BUY BE** 0.6004 shares, about $136. Why: new 20-day closing high, above its 50-day MA, market filter on; ranked 3 of 3 candidates by 60-day momentum. Size set by the risk budget. Planned stop about $181.37 (reset from the actual fill price).\n\n## Open positions\nNone.\n\n## Risk\n- Cash 100%, invested 0%, largest position none\n- No positions, so nothing is at risk.\n\n## Closed trades\n| Symbol | Entry date | Exit date | P/L | Return | Reason |\n|---|---|---|---|---|---|\n| NVDA | 2026-11-19 | 2026-11-20 | $-11.87 | -7.7% | closed below 50-day MA |\n| VFV.TO | 2026-11-19 | 2026-11-20 | $-7.51 | -1.5% | closed below 50-day MA |\n"
 }

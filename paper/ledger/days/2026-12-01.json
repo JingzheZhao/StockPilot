@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-01",
+  "sells": [],
+  "buys": [],
+  "skipped_buys": [],
+  "new_orders": [
+    {
+      "symbol": "TSLA",
+      "shares": 0.6484548387786436,
+      "signal_close": 424.4599914550781,
+      "atr": 19.82356698172433,
+      "score": 0.19876866118341985,
+      "rank": 1,
+      "candidates": 3,
+      "sized_by": "20% position cap",
+      "planned_stop": 384.8128574916295
+    },
+    {
+      "symbol": "COHR",
+      "shares": 0.5032261730213182,
+      "signal_close": 265.8599853515625,
+      "atr": 27.347855704171316,
+      "score": -0.05676577319069709,
+      "rank": 2,
+      "candidates": 3,
+      "sized_by": "risk budget",
+      "planned_stop": 211.16427394321988
+    },
+    {
+      "symbol": "BE",
+      "shares": 0.6003608242055338,
+      "signal_close": 227.22000122070312,
+      "atr": 22.92314256940569,
+      "score": -0.10143549804949137,
+      "rank": 3,
+      "candidates": 3,
+      "sized_by": "risk budget",
+      "planned_stop": 181.37371608189176
+    }
+  ],
+  "new_exits": {},
+  "equity": 1376.2156766349358,
+  "positions": 0,
+  "free_slots": 5,
+  "candidates_not_evaluated": [],
+  "corporate_actions": [],
+  "state": {
+    "asof": "2026-12-01",
+    "cash": 1376.2156766349358,
+    "positions": [],
+    "pending_entries": [
+      {
+        "symbol": "TSLA",
+        "shares": 0.6484548387786436,
+        "atr": 19.82356698172433,
+        "score": 0.19876866118341985,
+        "signal_close": 424.4599914550781
+      },
+      {
+        "symbol": "COHR",
+        "shares": 0.5032261730213182,
+        "atr": 27.347855704171316,
+        "score": -0.05676577319069709,
+        "signal_close": 265.8599853515625
+      },
+      {
+        "symbol": "BE",
+        "shares": 0.6003608242055338,
+        "atr": 22.92314256940569,
+        "score": -0.10143549804949137,
+        "signal_close": 227.22000122070312
+      }
+    ],
+    "pending_exits": {},
+    "last_close": {}
+  }
+}
