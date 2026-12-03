@@ -1,11 +1,11 @@
 {
   "status": "ORDERS QUEUED",
-  "status_detail": "Simulated orders are queued for the open of 2026-12-02.",
+  "status_detail": "Simulated orders are queued for the open of 2026-12-03.",
   "data_problems": [],
-  "asof": "2026-12-01",
-  "latest_completed_session": "2026-12-01",
-  "orders_valid_for_open_of": "2026-12-02",
-  "orders_expire_at": "2026-12-02T14:30:00+00:00",
+  "asof": "2026-12-02",
+  "latest_completed_session": "2026-12-02",
+  "orders_valid_for_open_of": "2026-12-03",
+  "orders_expire_at": "2026-12-03T14:30:00+00:00",
   "start": "2026-11-19",
   "strategy": "breakout",
   "universe": "S&P 500 members, top 50 by 60-day dollar volume, refreshed monthly",
@@ -64,54 +64,75 @@
   "currency": "CAD",
   "account_opened": true,
   "initial_capital": 2000.0,
-  "equity": 1965.4,
-  "equity_usd": 1376.22,
-  "usdcad": 1.4281200170516968,
-  "return_pct": -0.0173,
+  "equity": 1972.92,
+  "equity_usd": 1382.26,
+  "usdcad": 1.4273099899291992,
+  "return_pct": -0.0135,
   "benchmark": "all of it in VFV (S&P 500, CAD)",
-  "benchmark_return_pct": 0.0255,
+  "benchmark_return_pct": 0.0231,
   "notes": [],
   "market_filter_on": true,
   "next_open_orders": [
     {
       "side": "BUY",
-      "symbol": "TSLA",
-      "shares": 0.6485,
-      "approx_value": 275.24,
+      "symbol": "PANW",
+      "shares": 0.6027,
+      "approx_value": 243.84,
       "rank": 1,
-      "candidates": 3,
-      "sized_by": "20% position cap",
-      "planned_stop": 384.81
+      "candidates": 2,
+      "sized_by": "risk budget",
+      "planned_stop": 358.71
     },
     {
       "side": "BUY",
-      "symbol": "COHR",
-      "shares": 0.5032,
-      "approx_value": 133.79,
+      "symbol": "PLTR",
+      "shares": 1.4787,
+      "approx_value": 271.84,
       "rank": 2,
-      "candidates": 3,
+      "candidates": 2,
       "sized_by": "risk budget",
-      "planned_stop": 211.16
-    },
-    {
-      "side": "BUY",
-      "symbol": "BE",
-      "shares": 0.6004,
-      "approx_value": 136.41,
-      "rank": 3,
-      "candidates": 3,
-      "sized_by": "risk budget",
-      "planned_stop": 181.37
+      "planned_stop": 165.14
     }
   ],
   "no_signal_reasons": null,
   "candidates_not_evaluated": [],
-  "positions": [],
+  "positions": [
+    {
+      "symbol": "TSLA",
+      "shares": 0.6485,
+      "entry_date": "2026-12-02",
+      "entry_price": 420.14,
+      "last_close": 424.59,
+      "pnl_pct": 0.0106,
+      "stop": 380.49
+    },
+    {
+      "symbol": "COHR",
+      "shares": 0.5032,
+      "entry_date": "2026-12-02",
+      "entry_price": 256.13,
+      "last_close": 260.64,
+      "pnl_pct": 0.0176,
+      "stop": 201.43
+    },
+    {
+      "symbol": "BE",
+      "shares": 0.6004,
+      "entry_date": "2026-12-02",
+      "entry_price": 219.31,
+      "last_close": 225.79,
+      "pnl_pct": 0.0295,
+      "stop": 173.46
+    }
+  ],
   "risk": {
-    "cash_pct": 1.0,
-    "invested_pct": 0.0,
-    "largest": null,
-    "loss_if_all_stops_hit_pct": 0.0
+    "cash_pct": 0.6079,
+    "invested_pct": 0.3921,
+    "largest": [
+      "TSLA",
+      275.3274376223118
+    ],
+    "loss_if_all_stops_hit_pct": 0.065
   },
   "closed_trades": [
     {
@@ -132,5 +153,5 @@
     }
   ],
   "fees_paid": 2.0,
-  "report_markdown": "# Paper trading report 2026-12-01\n\n**Status: ORDERS QUEUED**. Simulated orders are queued for the open of 2026-12-02.\n\n- Data: recorded through 2026-12-01; latest completed NYSE session 2026-12-01\n- Account (simulated money): **CAD 1,965.40** (-1.73% on CAD 2,000 since 2026-11-19); all of it in VFV (S&P 500, CAD) over the same period: +2.55%\n- Booked in USD (US 1,376.22) because the strategy trades US stocks; USD/CAD 1.4281. Currency conversion costs are not modeled.\n- Market filter: ON, SPY above its 200-day MA, new buys allowed\n- Universe: S&P 500 members, top 50 by 60-day dollar volume, refreshed monthly\n- Buyable this month (50): AAPL ADI AMAT AMD AMZN AVGO BAC BE BRK-B CAT COHR COST CRM CRWD CSCO CVX DELL GEV GOOGL GS HOOD INTC JNJ JPM KLAC LITE LLY LRCX MA META MRNA MRVL MSFT MU NFLX NOW NVDA ORCL PANW PLTR QCOM SNDK STX TSLA TXN UNH V WDC WMT XOM\n\n## Orders for the open of 2026-12-02 (valid for that open only)\n- **BUY TSLA** 0.6485 shares, about $275. Why: new 20-day closing high, above its 50-day MA, market filter on; ranked 1 of 3 candidates by 60-day momentum. Size set by the 20% position cap. Planned stop about $384.81 (reset from the actual fill price).\n- **BUY COHR** 0.5032 shares, about $134. Why: new 20-day closing high, above its 50-day MA, market filter on; ranked 2 of 3 candidates by 60-day momentum. Size set by the risk budget. Planned stop about $211.16 (reset from the actual fill price).\n- **BUY BE** 0.6004 shares, about $136. Why: new 20-day closing high, above its 50-day MA, market filter on; ranked 3 of 3 candidates by 60-day momentum. Size set by the risk budget. Planned stop about $181.37 (reset from the actual fill price).\n\n## Open positions\nNone.\n\n## Risk\n- Cash 100%, invested 0%, largest position none\n- No positions, so nothing is at risk.\n\n## Closed trades\n| Symbol | Entry date | Exit date | P/L | Return | Reason |\n|---|---|---|---|---|---|\n| NVDA | 2026-11-19 | 2026-11-20 | $-11.87 | -7.7% | closed below 50-day MA |\n| VFV.TO | 2026-11-19 | 2026-11-20 | $-7.51 | -1.5% | closed below 50-day MA |\n"
+  "report_markdown": "# Paper trading report 2026-12-02\n\n**Status: ORDERS QUEUED**. Simulated orders are queued for the open of 2026-12-03.\n\n- Data: recorded through 2026-12-02; latest completed NYSE session 2026-12-02\n- Account (simulated money): **CAD 1,972.92** (-1.35% on CAD 2,000 since 2026-11-19); all of it in VFV (S&P 500, CAD) over the same period: +2.31%\n- Booked in USD (US 1,382.26) because the strategy trades US stocks; USD/CAD 1.4273. Currency conversion costs are not modeled.\n- Market filter: ON, SPY above its 200-day MA, new buys allowed\n- Universe: S&P 500 members, top 50 by 60-day dollar volume, refreshed monthly\n- Buyable this month (50): AAPL ADI AMAT AMD AMZN AVGO BAC BE BRK-B CAT COHR COST CRM CRWD CSCO CVX DELL GEV GOOGL GS HOOD INTC JNJ JPM KLAC LITE LLY LRCX MA META MRNA MRVL MSFT MU NFLX NOW NVDA ORCL PANW PLTR QCOM SNDK STX TSLA TXN UNH V WDC WMT XOM\n\n## Orders for the open of 2026-12-03 (valid for that open only)\n- **BUY PANW** 0.6027 shares, about $244. Why: new 20-day closing high, above its 50-day MA, market filter on; ranked 1 of 2 candidates by 60-day momentum. Size set by the risk budget. Planned stop about $358.71 (reset from the actual fill price).\n- **BUY PLTR** 1.4787 shares, about $272. Why: new 20-day closing high, above its 50-day MA, market filter on; ranked 2 of 2 candidates by 60-day momentum. Size set by the risk budget. Planned stop about $165.14 (reset from the actual fill price).\n\n## Simulated fills on 2026-12-02\n- Bought TSLA: planned 0.6485, filled 0.6485 shares at $420.14, stop $380.49\n- Bought COHR: planned 0.5032, filled 0.5032 shares at $256.13, stop $201.43\n- Bought BE: planned 0.6004, filled 0.6004 shares at $219.31, stop $173.46\n\n## Open positions\n| Symbol | Shares | Entry date | Entry price | Last close | P/L | Stop |\n|---|---|---|---|---|---|---|\n| TSLA | 0.6485 | 2026-12-02 | $420.14 | $424.59 | +1.1% | $380.49 |\n| COHR | 0.5032 | 2026-12-02 | $256.13 | $260.64 | +1.8% | $201.43 |\n| BE | 0.6004 | 2026-12-02 | $219.31 | $225.79 | +3.0% | $173.46 |\n\n## Risk\n- Cash 61%, invested 39%, largest position TSLA 20%\n- If every stop were hit at its stop price: −6.5% of equity. Overnight gaps can make the real loss larger (worst single trade in the backtest: −4.96% of equity).\n\n## Closed trades\n| Symbol | Entry date | Exit date | P/L | Return | Reason |\n|---|---|---|---|---|---|\n| NVDA | 2026-11-19 | 2026-11-20 | $-11.87 | -7.7% | closed below 50-day MA |\n| VFV.TO | 2026-11-19 | 2026-11-20 | $-7.51 | -1.5% | closed below 50-day MA |\n"
 }
