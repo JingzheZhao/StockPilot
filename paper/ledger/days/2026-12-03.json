@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-03",
+  "sells": [],
+  "buys": [
+    {
+      "symbol": "PANW",
+      "planned_shares": 0.6026871051158926,
+      "filled_shares": 0.6026871051158926,
+      "price": 446.6132096557617,
+      "fee": 1.0,
+      "stop": 400.7432232578822,
+      "note": ""
+    },
+    {
+      "symbol": "PLTR",
+      "planned_shares": 1.4786828007887665,
+      "filled_shares": 1.4786828007887665,
+      "price": 183.81686860656737,
+      "fee": 1.0,
+      "stop": 165.12100679016112,
+      "note": ""
+    }
+  ],
+  "skipped_buys": [],
+  "new_orders": [
+    {
+      "symbol": "CRWD",
+      "shares": 0.8050682982394084,
+      "signal_close": 271.6199951171875,
+      "atr": 17.292073931012833,
+      "score": 0.307122190222171,
+      "rank": 1,
+      "candidates": 2,
+      "sized_by": "risk budget",
+      "planned_stop": 237.03584725516183
+    }
+  ],
+  "new_exits": {
+    "PLTR": "signal"
+  },
+  "equity": 1392.1300532670539,
+  "positions": 5,
+  "free_slots": 1,
+  "candidates_not_evaluated": [
+    "SNDK"
+  ],
+  "corporate_actions": [],
+  "state": {
+    "asof": "2026-12-03",
+    "cash": 297.2438199581495,
+    "positions": [
+      {
+        "symbol": "TSLA",
+        "shares": 0.6484548387786436,
+        "entry_date": "2026-12-02",
+        "entry_price": 420.1399576721191,
+        "entry_fee": 1.0,
+        "stop": 380.49282370867047,
+        "bars_held": 2,
+        "peak_close": 420.1399576721191
+      },
+      {
+        "symbol": "COHR",
+        "shares": 0.5032261730213182,
+        "entry_date": "2026-12-02",
+        "entry_price": 256.128,
+        "entry_fee": 1.0,
+        "stop": 201.43228859165737,
+        "bars_held": 2,
+        "peak_close": 256.128
+      },
+      {
+        "symbol": "BE",
+        "shares": 0.6003608242055338,
+        "entry_date": "2026-12-02",
+        "entry_price": 219.30959694671628,
+        "entry_fee": 1.0,
+        "stop": 173.46331180790492,
+        "bars_held": 2,
+        "peak_close": 219.30959694671628
+      },
+      {
+        "symbol": "PANW",
+        "shares": 0.6026871051158926,
+        "entry_date": "2026-12-03",
+        "entry_price": 446.6132096557617,
+        "entry_fee": 1.0,
+        "stop": 400.7432232578822,
+        "bars_held": 1,
+        "peak_close": 446.6132096557617
+      },
+      {
+        "symbol": "PLTR",
+        "shares": 1.4786828007887665,
+        "entry_date": "2026-12-03",
+        "entry_price": 183.81686860656737,
+        "entry_fee": 1.0,
+        "stop": 165.12100679016112,
+        "bars_held": 1,
+        "peak_close": 183.81686860656737
+      }
+    ],
+    "pending_entries": [
+      {
+        "symbol": "CRWD",
+        "shares": 0.8050682982394084,
+        "atr": 17.292073931012833,
+        "score": 0.307122190222171,
+        "signal_close": 271.6199951171875
+      }
+    ],
+    "pending_exits": {
+      "PLTR": "signal"
+    },
+    "last_close": {
+      "BE": 227.17999267578125,
+      "COHR": 270.0400085449219,
+      "TSLA": 424.760009765625,
+      "PANW": 461.9100036621094,
+      "PLTR": 181.77000427246094
+    }
+  }
+}
