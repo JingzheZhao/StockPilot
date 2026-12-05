@@ -1,11 +1,11 @@
 {
-  "status": "ORDERS EXPIRED",
-  "status_detail": "The opening time for 2026-12-04 has passed.",
+  "status": "ORDERS QUEUED",
+  "status_detail": "Simulated orders are queued for the open of 2026-12-07.",
   "data_problems": [],
-  "asof": "2026-12-03",
-  "latest_completed_session": "2026-12-03",
-  "orders_valid_for_open_of": "2026-12-04",
-  "orders_expire_at": "2026-12-04T14:30:00+00:00",
+  "asof": "2026-12-04",
+  "latest_completed_session": "2026-12-04",
+  "orders_valid_for_open_of": "2026-12-07",
+  "orders_expire_at": "2026-12-07T14:30:00+00:00",
   "start": "2026-11-19",
   "strategy": "breakout",
   "universe": "S&P 500 members, top 50 by 60-day dollar volume, refreshed monthly",
@@ -64,27 +64,36 @@
   "currency": "CAD",
   "account_opened": true,
   "initial_capital": 2000.0,
-  "equity": 1981.34,
-  "equity_usd": 1392.13,
-  "usdcad": 1.4232399463653564,
-  "return_pct": -0.0093,
+  "equity": 1937.78,
+  "equity_usd": 1357.64,
+  "usdcad": 1.4273099899291992,
+  "return_pct": -0.0311,
   "benchmark": "all of it in VFV (S&P 500, CAD)",
-  "benchmark_return_pct": 0.0262,
+  "benchmark_return_pct": 0.0073,
   "notes": [],
-  "market_filter_on": true,
-  "next_open_orders": [],
-  "no_signal_reasons": null,
-  "candidates_not_evaluated": [
-    "SNDK"
+  "market_filter_on": false,
+  "next_open_orders": [
+    {
+      "side": "SELL",
+      "symbol": "COHR",
+      "reason": "closed below 50-day MA"
+    },
+    {
+      "side": "SELL",
+      "symbol": "BE",
+      "reason": "closed below 50-day MA"
+    }
   ],
+  "no_signal_reasons": null,
+  "candidates_not_evaluated": [],
   "positions": [
     {
       "symbol": "TSLA",
       "shares": 0.6485,
       "entry_date": "2026-12-02",
       "entry_price": 420.14,
-      "last_close": 424.76,
-      "pnl_pct": 0.011,
+      "last_close": 410.65,
+      "pnl_pct": -0.0226,
       "stop": 380.49
     },
     {
@@ -92,8 +101,8 @@
       "shares": 0.5032,
       "entry_date": "2026-12-02",
       "entry_price": 256.13,
-      "last_close": 270.04,
-      "pnl_pct": 0.0543,
+      "last_close": 244.3,
+      "pnl_pct": -0.0462,
       "stop": 201.43
     },
     {
@@ -101,8 +110,8 @@
       "shares": 0.6004,
       "entry_date": "2026-12-02",
       "entry_price": 219.31,
-      "last_close": 227.18,
-      "pnl_pct": 0.0359,
+      "last_close": 215.51,
+      "pnl_pct": -0.0173,
       "stop": 173.46
     },
     {
@@ -110,28 +119,28 @@
       "shares": 0.6027,
       "entry_date": "2026-12-03",
       "entry_price": 446.61,
-      "last_close": 461.91,
-      "pnl_pct": 0.0343,
+      "last_close": 466.61,
+      "pnl_pct": 0.0448,
       "stop": 400.74
     },
     {
-      "symbol": "PLTR",
-      "shares": 1.4787,
-      "entry_date": "2026-12-03",
-      "entry_price": 183.82,
-      "last_close": 181.77,
-      "pnl_pct": -0.0111,
-      "stop": 165.12
+      "symbol": "CRWD",
+      "shares": 0.8051,
+      "entry_date": "2026-12-04",
+      "entry_price": 271.12,
+      "last_close": 267.31,
+      "pnl_pct": -0.0141,
+      "stop": 236.54
     }
   ],
   "risk": {
-    "cash_pct": 0.2135,
-    "invested_pct": 0.7865,
+    "cash_pct": 0.2524,
+    "invested_pct": 0.7476,
     "largest": [
       "PANW",
-      278.3872029311881
+      281.2198212897023
     ],
-    "loss_if_all_stops_hit_pct": 0.1128
+    "loss_if_all_stops_hit_pct": 0.0964
   },
   "closed_trades": [
     {
@@ -149,8 +158,16 @@
       "pnl": -7.51,
       "return_pct": -0.0146,
       "reason": "closed below 50-day MA"
+    },
+    {
+      "symbol": "PLTR",
+      "entry_date": "2026-12-03",
+      "exit_date": "2026-12-04",
+      "pnl": -8.17,
+      "return_pct": -0.0299,
+      "reason": "closed below 50-day MA"
     }
   ],
-  "fees_paid": 2.0,
-  "report_markdown": "# Paper trading report 2026-12-03\n\n**Status: ORDERS EXPIRED**. The opening time for 2026-12-04 has passed.\n\n- Data: recorded through 2026-12-03; latest completed NYSE session 2026-12-03\n- Account (simulated money): **CAD 1,981.34** (-0.93% on CAD 2,000 since 2026-11-19); all of it in VFV (S&P 500, CAD) over the same period: +2.62%\n- Booked in USD (US 1,392.13) because the strategy trades US stocks; USD/CAD 1.4232. Currency conversion costs are not modeled.\n- Market filter: ON, SPY above its 200-day MA, new buys allowed\n- Universe: S&P 500 members, top 50 by 60-day dollar volume, refreshed monthly\n- Buyable this month (50): AAPL ADI AMAT AMD AMZN AVGO BAC BE BRK-B CAT COHR COST CRM CRWD CSCO CVX DELL GEV GOOGL GS HOOD INTC JNJ JPM KLAC LITE LLY LRCX MA META MRNA MRVL MSFT MU NFLX NOW NVDA ORCL PANW PLTR QCOM SNDK STX TSLA TXN UNH V WDC WMT XOM\n\n## Data note for 2026-12-03\n- Not evaluated (no usable price that day, so not buyable): SNDK. The other 49 were checked normally.\n\n## Orders for the open of 2026-12-04 (valid for that open only)\nNo active orders published.\n\n## Simulated fills on 2026-12-03\n- Bought PANW: planned 0.6027, filled 0.6027 shares at $446.61, stop $400.74\n- Bought PLTR: planned 1.4787, filled 1.4787 shares at $183.82, stop $165.12\n\n## Open positions\n| Symbol | Shares | Entry date | Entry price | Last close | P/L | Stop |\n|---|---|---|---|---|---|---|\n| TSLA | 0.6485 | 2026-12-02 | $420.14 | $424.76 | +1.1% | $380.49 |\n| COHR | 0.5032 | 2026-12-02 | $256.13 | $270.04 | +5.4% | $201.43 |\n| BE | 0.6004 | 2026-12-02 | $219.31 | $227.18 | +3.6% | $173.46 |\n| PANW | 0.6027 | 2026-12-03 | $446.61 | $461.91 | +3.4% | $400.74 |\n| PLTR | 1.4787 | 2026-12-03 | $183.82 | $181.77 | -1.1% | $165.12 |\n\n## Risk\n- Cash 21%, invested 79%, largest position PANW 20%\n- If every stop were hit at its stop price: −11.3% of equity. Overnight gaps can make the real loss larger (worst single trade in the backtest: −4.96% of equity).\n\n## Closed trades\n| Symbol | Entry date | Exit date | P/L | Return | Reason |\n|---|---|---|---|---|---|\n| NVDA | 2026-11-19 | 2026-11-20 | $-11.87 | -7.7% | closed below 50-day MA |\n| VFV.TO | 2026-11-19 | 2026-11-20 | $-7.51 | -1.5% | closed below 50-day MA |\n"
+  "fees_paid": 4.0,
+  "report_markdown": "# Paper trading report 2026-12-04\n\n**Status: ORDERS QUEUED**. Simulated orders are queued for the open of 2026-12-07.\n\n- Data: recorded through 2026-12-04; latest completed NYSE session 2026-12-04\n- Account (simulated money): **CAD 1,937.78** (-3.11% on CAD 2,000 since 2026-11-19); all of it in VFV (S&P 500, CAD) over the same period: +0.73%\n- Booked in USD (US 1,357.64) because the strategy trades US stocks; USD/CAD 1.4273. Currency conversion costs are not modeled.\n- Market filter: OFF, SPY below its 200-day MA, no new buys\n- Universe: S&P 500 members, top 50 by 60-day dollar volume, refreshed monthly\n- Buyable this month (50): AAPL ADI AMAT AMD AMZN AVGO BAC BE BRK-B CAT COHR COST CRM CRWD CSCO CVX DELL GEV GOOGL GS HOOD INTC JNJ JPM KLAC LITE LLY LRCX MA META MRNA MRVL MSFT MU NFLX NOW NVDA ORCL PANW PLTR QCOM SNDK STX TSLA TXN UNH V WDC WMT XOM\n\n## Orders for the open of 2026-12-07 (valid for that open only)\n- **SELL COHR** 0.5032 shares: closed below 50-day MA\n- **SELL BE** 0.6004 shares: closed below 50-day MA\n\n## Simulated fills on 2026-12-04\n- Bought CRWD: planned 0.8051, filled 0.8051 shares at $271.12, stop $236.54\n- Sold PLTR at $179.65: closed below 50-day MA, P/L $-8.17 (-3.0%)\n\n## Open positions\n| Symbol | Shares | Entry date | Entry price | Last close | P/L | Stop |\n|---|---|---|---|---|---|---|\n| TSLA | 0.6485 | 2026-12-02 | $420.14 | $410.65 | -2.3% | $380.49 |\n| COHR | 0.5032 | 2026-12-02 | $256.13 | $244.30 | -4.6% | $201.43 |\n| BE | 0.6004 | 2026-12-02 | $219.31 | $215.51 | -1.7% | $173.46 |\n| PANW | 0.6027 | 2026-12-03 | $446.61 | $466.61 | +4.5% | $400.74 |\n| CRWD | 0.8051 | 2026-12-04 | $271.12 | $267.31 | -1.4% | $236.54 |\n\n## Risk\n- Cash 25%, invested 75%, largest position PANW 21%\n- If every stop were hit at its stop price: −9.6% of equity. Overnight gaps can make the real loss larger (worst single trade in the backtest: −4.96% of equity).\n\n## Closed trades\n| Symbol | Entry date | Exit date | P/L | Return | Reason |\n|---|---|---|---|---|---|\n| NVDA | 2026-11-19 | 2026-11-20 | $-11.87 | -7.7% | closed below 50-day MA |\n| VFV.TO | 2026-11-19 | 2026-11-20 | $-7.51 | -1.5% | closed below 50-day MA |\n| PLTR | 2026-12-03 | 2026-12-04 | $-8.17 | -3.0% | closed below 50-day MA |\n"
 }

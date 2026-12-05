@@ -6,3 +6,5 @@ asof,side,symbol,shares,reason
 2026-12-02,BUY,PLTR,1.4787,rank 2 of 2
 2026-12-03,SELL,PLTR,,signal
 2026-12-03,BUY,CRWD,0.8051,rank 1 of 2
+2026-12-04,SELL,COHR,,signal
+2026-12-04,SELL,BE,,signal

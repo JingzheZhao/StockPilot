@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-04",
+  "sells": [
+    {
+      "symbol": "PLTR",
+      "entry_date": "2026-12-03",
+      "entry_price": 183.81686860656737,
+      "exit_date": "2026-12-04",
+      "exit_price": 179.6451331100464,
+      "shares": 1.4786828007887665,
+      "fees": 2.0,
+      "pnl": -8.168673528145519,
+      "return_pct": -0.029943066915638476,
+      "bars_held": 1,
+      "exit_reason": "signal"
+    }
+  ],
+  "buys": [
+    {
+      "symbol": "CRWD",
+      "planned_shares": 0.8050682982394084,
+      "filled_shares": 0.8050682982394084,
+      "price": 271.1204778442383,
+      "fee": 1.0,
+      "stop": 236.5363299822126,
+      "note": ""
+    }
+  ],
+  "skipped_buys": [],
+  "new_orders": [],
+  "new_exits": {
+    "COHR": "signal",
+    "BE": "signal"
+  },
+  "equity": 1357.6440020621299,
+  "positions": 5,
+  "free_slots": 2,
+  "candidates_not_evaluated": [],
+  "corporate_actions": [],
+  "state": {
+    "asof": "2026-12-04",
+    "cash": 342.6114868174676,
+    "positions": [
+      {
+        "symbol": "TSLA",
+        "shares": 0.6484548387786436,
+        "entry_date": "2026-12-02",
+        "entry_price": 420.1399576721191,
+        "entry_fee": 1.0,
+        "stop": 380.49282370867047,
+        "bars_held": 3,
+        "peak_close": 420.1399576721191
+      },
+      {
+        "symbol": "COHR",
+        "shares": 0.5032261730213182,
+        "entry_date": "2026-12-02",
+        "entry_price": 256.128,
+        "entry_fee": 1.0,
+        "stop": 201.43228859165737,
+        "bars_held": 3,
+        "peak_close": 256.128
+      },
+      {
+        "symbol": "BE",
+        "shares": 0.6003608242055338,
+        "entry_date": "2026-12-02",
+        "entry_price": 219.30959694671628,
+        "entry_fee": 1.0,
+        "stop": 173.46331180790492,
+        "bars_held": 3,
+        "peak_close": 219.30959694671628
+      },
+      {
+        "symbol": "PANW",
+        "shares": 0.6026871051158926,
+        "entry_date": "2026-12-03",
+        "entry_price": 446.6132096557617,
+        "entry_fee": 1.0,
+        "stop": 400.7432232578822,
+        "bars_held": 2,
+        "peak_close": 446.6132096557617
+      },
+      {
+        "symbol": "CRWD",
+        "shares": 0.8050682982394084,
+        "entry_date": "2026-12-04",
+        "entry_price": 271.1204778442383,
+        "entry_fee": 1.0,
+        "stop": 236.5363299822126,
+        "bars_held": 1,
+        "peak_close": 271.1204778442383
+      }
+    ],
+    "pending_entries": [],
+    "pending_exits": {
+      "COHR": "signal",
+      "BE": "signal"
+    },
+    "last_close": {
+      "BE": 215.50999450683594,
+      "COHR": 244.3000030517578,
+      "TSLA": 410.6499938964844,
+      "PANW": 466.6099853515625,
+      "CRWD": 267.30999755859375
+    }
+  }
+}
