@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-07",
+  "sells": [
+    {
+      "symbol": "COHR",
+      "entry_date": "2026-12-02",
+      "entry_price": 256.128,
+      "exit_date": "2026-12-07",
+      "exit_price": 226.83652194976807,
+      "shares": 0.5032261730213182,
+      "fees": 2.0,
+      "pnl": -16.740238401356166,
+      "return_pct": -0.12887980622512246,
+      "bars_held": 3,
+      "exit_reason": "signal"
+    },
+    {
+      "symbol": "BE",
+      "entry_date": "2026-12-02",
+      "entry_price": 219.30959694671628,
+      "exit_date": "2026-12-07",
+      "exit_price": 201.38926049041748,
+      "shares": 0.6003608242055338,
+      "fees": 2.0,
+      "pnl": -12.758667964944024,
+      "return_pct": -0.09617215171613087,
+      "bars_held": 3,
+      "exit_reason": "signal"
+    },
+    {
+      "symbol": "TSLA",
+      "entry_date": "2026-12-02",
+      "entry_price": 420.1399576721191,
+      "exit_date": "2026-12-07",
+      "exit_price": 370.62459255981446,
+      "shares": 0.6484548387786436,
+      "fees": 2.0,
+      "pnl": -34.108478100965215,
+      "return_pct": -0.12473762070524595,
+      "bars_held": 3,
+      "exit_reason": "stop"
+    }
+  ],
+  "buys": [],
+  "skipped_buys": [],
+  "new_orders": [],
+  "new_exits": {},
+  "equity": 1286.9282284921092,
+  "positions": 2,
+  "free_slots": 3,
+  "candidates_not_evaluated": [],
+  "corporate_actions": [],
+  "state": {
+    "asof": "2026-12-07",
+    "cash": 815.0010944896605,
+    "positions": [
+      {
+        "symbol": "PANW",
+        "shares": 0.6026871051158926,
+        "entry_date": "2026-12-03",
+        "entry_price": 446.6132096557617,
+        "entry_fee": 1.0,
+        "stop": 400.7432232578822,
+        "bars_held": 3,
+        "peak_close": 446.6132096557617
+      },
+      {
+        "symbol": "CRWD",
+        "shares": 0.8050682982394084,
+        "entry_date": "2026-12-04",
+        "entry_price": 271.1204778442383,
+        "entry_fee": 1.0,
+        "stop": 236.5363299822126,
+        "bars_held": 2,
+        "peak_close": 271.1204778442383
+      }
+    ],
+    "pending_entries": [],
+    "pending_exits": {},
+    "last_close": {
+      "PANW": 455.1400146484375,
+      "CRWD": 245.47000122070312
+    }
+  }
+}
