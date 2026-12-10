@@ -1,9 +1,11 @@
 {
-  "status": "NO SIGNAL",
-  "status_detail": "Data is complete and no buy or sell rule fired.",
-  "data_problems": [],
+  "status": "DATA ERROR",
+  "status_detail": "Some data failed the checks, so the ledger stopped at the last good session.",
+  "data_problems": [
+    "SPY data ends 2026-12-08, but the latest completed session is 2026-12-09 (data provider late?)"
+  ],
   "asof": "2026-12-08",
-  "latest_completed_session": "2026-12-08",
+  "latest_completed_session": "2026-12-09",
   "orders_valid_for_open_of": "2026-12-09",
   "orders_expire_at": "2026-12-09T14:30:00+00:00",
   "start": "2026-11-19",
@@ -73,33 +75,7 @@
   "notes": [],
   "market_filter_on": false,
   "next_open_orders": [],
-  "no_signal_reasons": {
-    "buyable": 50,
-    "evaluated": 48,
-    "above_50d_ma": 13,
-    "new_20d_high": 5,
-    "both": [
-      "CSCO",
-      "MA",
-      "META",
-      "PLTR",
-      "V"
-    ],
-    "closest": [
-      [
-        "AAPL",
-        0.012681883651352255
-      ],
-      [
-        "LLY",
-        0.013622656236673691
-      ],
-      [
-        "COST",
-        0.025675506288949324
-      ]
-    ]
-  },
+  "no_signal_reasons": null,
   "candidates_not_evaluated": [],
   "positions": [
     {
@@ -181,5 +157,5 @@
     }
   ],
   "fees_paid": 10.0,
-  "report_markdown": "# Paper trading report 2026-12-08\n\n**Status: NO SIGNAL**. Data is complete and no buy or sell rule fired.\n\n- Data: recorded through 2026-12-08; latest completed NYSE session 2026-12-08\n- Account (simulated money): **CAD 1,861.18** (-6.94% on CAD 2,000 since 2026-11-19); all of it in VFV (S&P 500, CAD) over the same period: +0.45%\n- Booked in USD (US 1,306.02) because the strategy trades US stocks; USD/CAD 1.4251. Currency conversion costs are not modeled.\n- Market filter: OFF, SPY below its 200-day MA, no new buys\n- Universe: S&P 500 members, top 50 by 60-day dollar volume, refreshed monthly\n- Buyable this month (50): AAPL ADI AMAT AMD AMZN AVGO BAC BE BRK-B CAT COHR COST CRM CRWD CSCO CVX DELL GEV GOOGL GS HOOD INTC JNJ JPM KLAC LITE LLY LRCX MA META MRNA MRVL MSFT MU NFLX NOW NVDA ORCL PANW PLTR QCOM SNDK STX TSLA TXN UNH V WDC WMT XOM\n\n## Orders for the open of 2026-12-09 (valid for that open only)\nNone.\n\n## Why no orders\n- The market filter is off, so no new positions are opened.\n- Of 48 buyable stocks with a price (not already held), 13 closed above their 50-day MA and 5 made a new 20-day closing high; 5 did both.\n- Closest to a signal (above the 50-day MA, gain needed for a new 20-day high): AAPL (+1.3%), LLY (+1.4%), COST (+2.6%)\n\n## Open positions\n| Symbol | Shares | Entry date | Entry price | Last close | P/L | Stop |\n|---|---|---|---|---|---|---|\n| PANW | 0.6027 | 2026-12-03 | $446.61 | $471.11 | +5.5% | $400.74 |\n| CRWD | 0.8051 | 2026-12-04 | $271.12 | $257.23 | -5.1% | $236.54 |\n\n## Risk\n- Cash 62%, invested 38%, largest position PANW 22%\n- If every stop were hit at its stop price: −4.5% of equity. Overnight gaps can make the real loss larger (worst single trade in the backtest: −4.96% of equity).\n\n## Closed trades\n| Symbol | Entry date | Exit date | P/L | Return | Reason |\n|---|---|---|---|---|---|\n| NVDA | 2026-11-19 | 2026-11-20 | $-11.87 | -7.7% | closed below 50-day MA |\n| VFV.TO | 2026-11-19 | 2026-11-20 | $-7.51 | -1.5% | closed below 50-day MA |\n| PLTR | 2026-12-03 | 2026-12-04 | $-8.17 | -3.0% | closed below 50-day MA |\n| COHR | 2026-12-02 | 2026-12-07 | $-16.74 | -12.9% | closed below 50-day MA |\n| BE | 2026-12-02 | 2026-12-07 | $-12.76 | -9.6% | closed below 50-day MA |\n| TSLA | 2026-12-02 | 2026-12-07 | $-34.11 | -12.5% | stop-loss hit |\n"
+  "report_markdown": "# Paper trading report 2026-12-08\n\n**Status: DATA ERROR**. Some data failed the checks, so the ledger stopped at the last good session.\n\n- Data: recorded through 2026-12-08; latest completed NYSE session 2026-12-09\n- Account (simulated money): **CAD 1,861.18** (-6.94% on CAD 2,000 since 2026-11-19); all of it in VFV (S&P 500, CAD) over the same period: +0.45%\n- Booked in USD (US 1,306.02) because the strategy trades US stocks; USD/CAD 1.4251. Currency conversion costs are not modeled.\n- Market filter: OFF, SPY below its 200-day MA, no new buys\n- Universe: S&P 500 members, top 50 by 60-day dollar volume, refreshed monthly\n- Buyable this month (50): AAPL ADI AMAT AMD AMZN AVGO BAC BE BRK-B CAT COHR COST CRM CRWD CSCO CVX DELL GEV GOOGL GS HOOD INTC JNJ JPM KLAC LITE LLY LRCX MA META MRNA MRVL MSFT MU NFLX NOW NVDA ORCL PANW PLTR QCOM SNDK STX TSLA TXN UNH V WDC WMT XOM\n\n## Data problems (no new orders published)\n- SPY data ends 2026-12-08, but the latest completed session is 2026-12-09 (data provider late?)\n\n## Orders for the open of 2026-12-09 (valid for that open only)\nNo active orders published.\n\n## Open positions\n| Symbol | Shares | Entry date | Entry price | Last close | P/L | Stop |\n|---|---|---|---|---|---|---|\n| PANW | 0.6027 | 2026-12-03 | $446.61 | $471.11 | +5.5% | $400.74 |\n| CRWD | 0.8051 | 2026-12-04 | $271.12 | $257.23 | -5.1% | $236.54 |\n\n## Risk\n- Cash 62%, invested 38%, largest position PANW 22%\n- If every stop were hit at its stop price: −4.5% of equity. Overnight gaps can make the real loss larger (worst single trade in the backtest: −4.96% of equity).\n\n## Closed trades\n| Symbol | Entry date | Exit date | P/L | Return | Reason |\n|---|---|---|---|---|---|\n| NVDA | 2026-11-19 | 2026-11-20 | $-11.87 | -7.7% | closed below 50-day MA |\n| VFV.TO | 2026-11-19 | 2026-11-20 | $-7.51 | -1.5% | closed below 50-day MA |\n| PLTR | 2026-12-03 | 2026-12-04 | $-8.17 | -3.0% | closed below 50-day MA |\n| COHR | 2026-12-02 | 2026-12-07 | $-16.74 | -12.9% | closed below 50-day MA |\n| BE | 2026-12-02 | 2026-12-07 | $-12.76 | -9.6% | closed below 50-day MA |\n| TSLA | 2026-12-02 | 2026-12-07 | $-34.11 | -12.5% | stop-loss hit |\n"
 }
