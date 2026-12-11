@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-10",
+  "sells": [
+    {
+      "symbol": "CRWD",
+      "entry_date": "2026-12-04",
+      "entry_price": 271.1204778442383,
+      "exit_date": "2026-12-10",
+      "exit_price": 236.4180618172215,
+      "shares": 0.8050682982394084,
+      "fees": 2.0,
+      "pnl": -29.93781501566636,
+      "return_pct": -0.13653370964806466,
+      "bars_held": 4,
+      "exit_reason": "stop"
+    }
+  ],
+  "buys": [],
+  "skipped_buys": [],
+  "new_orders": [],
+  "new_exits": {},
+  "equity": 1268.985739845593,
+  "positions": 1,
+  "free_slots": 4,
+  "candidates_not_evaluated": [],
+  "corporate_actions": [],
+  "state": {
+    "asof": "2026-12-10",
+    "cash": 1004.3337811899103,
+    "positions": [
+      {
+        "symbol": "PANW",
+        "shares": 0.6026871051158926,
+        "entry_date": "2026-12-03",
+        "entry_price": 446.6132096557617,
+        "entry_fee": 1.0,
+        "stop": 400.7432232578822,
+        "bars_held": 6,
+        "peak_close": 446.6132096557617
+      }
+    ],
+    "pending_entries": [],
+    "pending_exits": {},
+    "last_close": {
+      "PANW": 439.1199951171875
+    }
+  }
+}
