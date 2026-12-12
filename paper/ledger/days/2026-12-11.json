@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-11",
+  "sells": [],
+  "buys": [],
+  "skipped_buys": [],
+  "new_orders": [],
+  "new_exits": {},
+  "equity": 1269.4076281761943,
+  "positions": 1,
+  "free_slots": 4,
+  "candidates_not_evaluated": [],
+  "corporate_actions": [],
+  "state": {
+    "asof": "2026-12-11",
+    "cash": 1004.3337811899103,
+    "positions": [
+      {
+        "symbol": "PANW",
+        "shares": 0.6026871051158926,
+        "entry_date": "2026-12-03",
+        "entry_price": 446.6132096557617,
+        "entry_fee": 1.0,
+        "stop": 400.7432232578822,
+        "bars_held": 7,
+        "peak_close": 446.6132096557617
+      }
+    ],
+    "pending_entries": [],
+    "pending_exits": {},
+    "last_close": {
+      "PANW": 439.82000732421875
+    }
+  }
+}
