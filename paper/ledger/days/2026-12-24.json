@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-24",
+  "sells": [],
+  "buys": [],
+  "skipped_buys": [],
+  "new_orders": [
+    {
+      "symbol": "V",
+      "shares": 0.5839162661375074,
+      "signal_close": 447.4100036621094,
+      "atr": 7.3514251708984375,
+      "score": 0.24512292427932336,
+      "rank": 1,
+      "candidates": 8,
+      "sized_by": "20% position cap",
+      "planned_stop": 432.7071533203125
+    },
+    {
+      "symbol": "MA",
+      "shares": 0.38111421390941647,
+      "signal_close": 685.489990234375,
+      "atr": 11.409284319196429,
+      "score": 0.24302324088540006,
+      "rank": 2,
+      "candidates": 8,
+      "sized_by": "20% position cap",
+      "planned_stop": 662.6714215959821
+    },
+    {
+      "symbol": "CSCO",
+      "shares": 1.960894596928567,
+      "signal_close": 133.22999572753906,
+      "atr": 5.0221437726702005,
+      "score": 0.23785189192047596,
+      "rank": 3,
+      "candidates": 8,
+      "sized_by": "20% position cap",
+      "planned_stop": 123.18570818219867
+    },
+    {
+      "symbol": "BRK-B",
+      "shares": 0.4444235962774622,
+      "signal_close": 587.8400268554688,
+      "atr": 7.894291469029018,
+      "score": 0.1805201575355404,
+      "rank": 4,
+      "candidates": 8,
+      "sized_by": "20% position cap",
+      "planned_stop": 572.0514439174107
+    }
+  ],
+  "new_exits": {},
+  "equity": 1306.249893854737,
+  "positions": 1,
+  "free_slots": 4,
+  "candidates_not_evaluated": [],
+  "corporate_actions": [],
+  "state": {
+    "asof": "2026-12-24",
+    "cash": 1004.3337811899103,
+    "positions": [
+      {
+        "symbol": "PANW",
+        "shares": 0.6026871051158926,
+        "entry_date": "2026-12-03",
+        "entry_price": 446.6132096557617,
+        "entry_fee": 1.0,
+        "stop": 400.7432232578822,
+        "bars_held": 16,
+        "peak_close": 446.6132096557617
+      }
+    ],
+    "pending_entries": [
+      {
+        "symbol": "V",
+        "shares": 0.5839162661375074,
+        "atr": 7.3514251708984375,
+        "score": 0.24512292427932336,
+        "signal_close": 447.4100036621094
+      },
+      {
+        "symbol": "MA",
+        "shares": 0.38111421390941647,
+        "atr": 11.409284319196429,
+        "score": 0.24302324088540006,
+        "signal_close": 685.489990234375
+      },
+      {
+        "symbol": "CSCO",
+        "shares": 1.960894596928567,
+        "atr": 5.0221437726702005,
+        "score": 0.23785189192047596,
+        "signal_close": 133.22999572753906
+      },
+      {
+        "symbol": "BRK-B",
+        "shares": 0.4444235962774622,
+        "atr": 7.894291469029018,
+        "score": 0.1805201575355404,
+        "signal_close": 587.8400268554688
+      }
+    ],
+    "pending_exits": {},
+    "last_close": {
+      "PANW": 500.95001220703125
+    }
+  }
+}
