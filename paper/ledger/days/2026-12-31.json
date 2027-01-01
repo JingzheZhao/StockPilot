@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-31",
+  "sells": [],
+  "buys": [],
+  "skipped_buys": [],
+  "new_orders": [],
+  "new_exits": {},
+  "equity": 1295.9163924882657,
+  "positions": 5,
+  "free_slots": 0,
+  "candidates_not_evaluated": [],
+  "corporate_actions": [],
+  "state": {
+    "asof": "2026-12-31",
+    "cash": 0.0,
+    "positions": [
+      {
+        "symbol": "PANW",
+        "shares": 0.6026871051158926,
+        "entry_date": "2026-12-03",
+        "entry_price": 446.6132096557617,
+        "entry_fee": 1.0,
+        "stop": 400.7432232578822,
+        "bars_held": 20,
+        "peak_close": 446.6132096557617
+      },
+      {
+        "symbol": "V",
+        "shares": 0.5839162661375074,
+        "entry_date": "2026-12-28",
+        "entry_price": 446.8833336639404,
+        "entry_fee": 1.0,
+        "stop": 432.1804833221435,
+        "bars_held": 4,
+        "peak_close": 446.8833336639404
+      },
+      {
+        "symbol": "MA",
+        "shares": 0.38111421390941647,
+        "entry_date": "2026-12-28",
+        "entry_price": 684.8922627868652,
+        "entry_fee": 1.0,
+        "stop": 662.0736941484723,
+        "bars_held": 4,
+        "peak_close": 684.8922627868652
+      },
+      {
+        "symbol": "CSCO",
+        "shares": 1.960894596928567,
+        "entry_date": "2026-12-28",
+        "entry_price": 133.3966668319702,
+        "entry_fee": 1.0,
+        "stop": 123.35237928662981,
+        "bars_held": 4,
+        "peak_close": 133.3966668319702
+      },
+      {
+        "symbol": "BRK-B",
+        "shares": 0.3683035128478554,
+        "entry_date": "2026-12-28",
+        "entry_price": 588.6241820983886,
+        "entry_fee": 1.0,
+        "stop": 572.8355991603305,
+        "bars_held": 4,
+        "peak_close": 588.6241820983886
+      }
+    ],
+    "pending_entries": [],
+    "pending_exits": {},
+    "last_close": {
+      "PANW": 514.1699829101562,
+      "BRK-B": 587.010009765625,
+      "CSCO": 134.30999755859375,
+      "MA": 663.5999755859375,
+      "V": 434.239990234375
+    }
+  }
+}
